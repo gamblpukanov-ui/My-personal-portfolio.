@@ -44,3 +44,51 @@ function resetCounter() {
     count = 0;
     document.getElementById("counter").textContent = count;
 }
+
+// HIDZARU MODAL
+
+const modal = document.getElementById("contacts");
+const closeModal = document.getElementById("closeModal");
+
+function openModal() {
+    modal.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function hideModal() {
+    modal.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+// Открытие окна по всем ссылкам на контакты
+document.querySelectorAll('a[href="#contacts"]').forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+        openModal();
+    });
+});
+
+// Закрытие
+closeModal.addEventListener("click", hideModal);
+
+// Нажатие на фон
+modal.addEventListener("click", function(event) {
+    if (event.target === modal) {
+        hideModal();
+    }
+});
+
+// Закрытие клавишей Escape
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        hideModal();
+    }
+});
+
+// Демонстрация отправки формы
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("successMessage").style.display = "block";
+    this.style.display = "none";
+});

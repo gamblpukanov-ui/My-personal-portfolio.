@@ -598,3 +598,174 @@ body {
     color: #777786;
     font-size: 13px;
 }
+
+/* ===== HIDZARU MODAL ===== */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(3, 3, 10, 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.modal-overlay.active {
+    display: flex;
+    animation: overlayShow 0.3s ease;
+}
+
+.modal-window {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    padding: 45px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 24px;
+    background: linear-gradient(
+        145deg,
+        rgba(30, 30, 48, 0.98),
+        rgba(10, 10, 20, 0.98)
+    );
+    box-shadow: 0 25px 100px rgba(0,0,0,0.6),
+                0 0 45px rgba(110,80,255,0.12);
+    animation: modalShow 0.4s ease;
+}
+
+.modal-close {
+    position: absolute;
+    top: 17px;
+    right: 20px;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-close:hover {
+    background: #7657ff;
+    transform: rotate(90deg);
+}
+
+.modal-label {
+    color: #947cff;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.modal-window h2 {
+    color: white;
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.modal-window h2 span {
+    color: #947cff;
+}
+
+.modal-description {
+    color: #9999ae;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.modal-window input,
+.modal-window textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    margin-bottom: 14px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.04);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.modal-window input:focus,
+.modal-window textarea:focus {
+    border-color: #947cff;
+    background: rgba(148,124,255,0.07);
+}
+
+.modal-window textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.modal-submit {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(100deg, #7657ff, #a06cff);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(118,87,255,0.3);
+}
+
+.modal-submit span {
+    margin-left: 8px;
+}
+
+.modal-footer {
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    color: #66667a;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.success-message {
+    display: none;
+    color: #a995ff;
+    padding: 15px 0;
+}
+
+@keyframes overlayShow {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+    .modal-window {
+        padding: 35px 22px;
+    }
+
+    .modal-window h2 {
+        font-size: 27px;
+    }
+}

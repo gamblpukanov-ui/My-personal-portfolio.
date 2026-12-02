@@ -24,7 +24,7 @@
             <a href="#contacts">Контакты</a>
         </nav>
 
-        <a href="https://t.me/HlDZARU" class="header-button">
+        <a href="#contacts" class="header-button">
             Обсудить проект
         </a>
 
@@ -64,7 +64,55 @@
 
     </main>
 
-<section class="contacts" id="contacts">
+
+<!-- BEAUTIFUL CONTACT MODAL -->
+<div class="modal-overlay" id="contacts">
+
+    <div class="modal-window">
+
+        <button class="modal-close" id="closeModal" aria-label="Закрыть">
+            ×
+        </button>
+
+        <div class="modal-label">HIDZARU DIGITAL AGENCY</div>
+
+        <h2>Давайте создадим<br><span>что-то великое.</span></h2>
+
+        <p class="modal-description">
+            Расскажите нам о своей идее.
+            Мы свяжемся с вами для обсуждения проекта.
+        </p>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                placeholder="Ваше имя" required>
+
+            <input type="email" id="email"
+                placeholder="Ваш Email" required>
+
+            <textarea id="message"
+                placeholder="Расскажите о вашем проекте"
+                required></textarea>
+
+            <button type="submit" class="modal-submit">
+                Отправить заявку <span>→</span>
+            </button>
+
+        </form>
+
+        <div class="success-message" id="successMessage">
+            Спасибо! Ваша заявка подготовлена.
+        </div>
+
+        <div class="modal-footer">
+            © 2026 HIDZARU
+        </div>
+
+    </div>
+
+</div>
+
 
     <div class="section-heading">
         <span>ДАВАЙТЕ РАБОТАТЬ ВМЕСТЕ</span>
