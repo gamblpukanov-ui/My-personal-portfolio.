@@ -1,91 +1,268 @@
+
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b12">
-  <title>Hidzaru — веб-портфолио</title>
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; background: #090b12; color: #f4f6ff;
-      font-family: Arial, sans-serif; line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
-    header {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(9,11,18,.88); backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(255,255,255,.08);
-    }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .logo { font-size: 23px; font-weight: 800; letter-spacing: 3px; }
-    .logo span { color: #ff55b8; }
-    nav { display: flex; gap: 28px; align-items: center; }
-    nav a { color: #b9c1d5; transition: .2s; }
-    nav a:hover, nav a.active { color: #fff; }
-    .hero { min-height: 610px; display: flex; align-items: center; padding: 90px 0; }
-    .eyebrow { color: #ff55b8; text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: bold; }
-    h1 { font-size: clamp(42px, 7vw, 78px); line-height: 1.04; margin: 18px 0; max-width: 800px; }
-    h1 span { color: #ff55b8; }
-    .lead { max-width: 620px; color: #aab3c8; font-size: 18px; margin-bottom: 32px; }
-    .actions { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn { display: inline-flex; padding: 13px 22px; border-radius: 12px; font-weight: 700; transition: .2s; }
-    .btn.primary { background: #ff55b8; color: white; box-shadow: 0 8px 30px rgba(57,124,255,.22); }
-    .btn.secondary { border: 1px solid #30394d; color: #e8edfa; }
-    .btn:hover { transform: translateY(-3px); }
-    .section { padding: 60px 0 90px; }
-    .section h2 { font-size: 32px; margin: 0 0 12px; }
-    .muted { color: #aab3c8; }
-    .feature {
-      margin-top: 28px; padding: 30px; border: 1px solid #222b3d;
-      border-radius: 20px; background: linear-gradient(135deg, #121a2a, #0d111b);
-    }
-    .feature p { color: #aab3c8; max-width: 700px; }
-    footer { border-top: 1px solid rgba(255,255,255,.08); padding: 25px 0; color: #8490a8; font-size: 14px; }
-    @media (max-width: 600px) {
-      .nav { min-height: 68px; } nav { gap: 14px; font-size: 14px; }
-      .logo { font-size: 19px; } .hero { min-height: 540px; padding: 65px 0; }
-      .lead { font-size: 16px; } .feature { padding: 22px; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HIDZARU — Digital Agency</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="logo" href="index.html">HID<span>Z</span>ARU</a>
-      <nav>
-        <a class="active" href="index.html">Главная</a>
-        <a href="projects.html">Мои проекты</a>
-      </nav>
+
+    <header class="header">
+
+        <div class="logo">HIDZARU<span>.</span></div>
+
+        <nav class="navigation">
+            <a href="#home">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="https://t.me/HlDZARU" class="header-button">
+            Обсудить проект
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="subtitle">
+                    DIGITAL MARKETING AGENCY
+                </div>
+
+                <h1>
+                    Создаём цифровое
+                    <span>будущее.</span>
+                </h1>
+
+                <p>
+                    Помогаем компаниям развиваться,
+                    привлекать клиентов и выделяться
+                    среди конкурентов.
+                </p>
+
+                <a href="#contacts" class="main-button">
+                    Начать сотрудничество
+                </a>
+
+            </div>
+
+            <div class="hero-decoration"></div>
+
+        </section>
+
+    </main>
+
+<section class="contacts" id="contacts">
+
+    <div class="section-heading">
+        <span>ДАВАЙТЕ РАБОТАТЬ ВМЕСТЕ</span>
+        <h2>Есть идея? Обсудим!</h2>
+        <p>
+            Расскажите о своём проекте,
+            и мы поможем воплотить его в жизнь.
+        </p>
     </div>
-  </header>
 
-  <main>
-    <section class="hero wrap">
-      <div>
-        <div class="eyebrow">Личное портфолио</div>
-        <h1>Создаю сайты.<br><span>Из идеи — в реальность.</span></h1>
-        <p class="lead">Привет! Это Hidzaru — место, где я собираю свои веб-проекты, эксперименты с дизайном и новые работы.</p>
-        <div class="actions">
-          <a class="btn primary" href="projects.html">Смотреть проекты</a>
-          <a class="btn secondary" href="https://t.me/HlDZARU" target="_blank" rel="noopener noreferrer">Связаться в Telegram</a>
+    <div class="contact-container">
+
+        <form id="contactForm" onsubmit="event.preventDefault(); checkForm();">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Ваше имя"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Ваш Email"
+                required
+            >
+
+            <textarea
+                placeholder="Расскажите о вашем проекте"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Отправить заявку
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="logo">HIDZARU<span>.</span></div>
+
+    <p>© 2026 HIDZARU. Все права защищены.</p>
+</footer>
+
+
+<section class="portfolio" id="portfolio">
+
+    <div class="section-heading">
+        <span>НАШИ РАБОТЫ</span>
+        <h2>Избранные проекты</h2>
+        <p>
+            Решения, которые помогают брендам
+            становиться заметнее.
+        </p>
+    </div>
+
+    <div class="portfolio-container">
+
+        <div class="project-card">
+            <div class="project-image project-one">
+                <span>01</span>
+            </div>
+
+            <div class="project-info">
+                <span>WEB DESIGN</span>
+                <h3>Digital Experience</h3>
+                <p>Разработка современного сайта.</p>
+            </div>
         </div>
-      </div>
-    </section>
-    <section class="section wrap">
-      <div class="eyebrow">О сайте</div>
-      <h2>Добро пожаловать в Hidzaru</h2>
-      <p class="muted">Здесь будут появляться мои работы, идеи и эксперименты с современным веб-дизайном.</p>
-      <div class="feature">
-        <h2>Мой подход</h2>
-        <p>Мне интересны чистый дизайн, удобная навигация и плавные анимации. Я постоянно учусь и постепенно превращаю идеи в готовые проекты.</p>
-        <a class="btn secondary" href="projects.html">Перейти к работам →</a>
-      </div>
-    </section>
-  </main>
 
-  <footer><div class="wrap">© 2026 Hidzaru. Моё портфолио.</div></footer>
+        <div class="project-card">
+            <div class="project-image project-two">
+                <span>02</span>
+            </div>
+
+            <div class="project-info">
+                <span>BRANDING</span>
+                <h3>Creative Identity</h3>
+                <p>Создание фирменного стиля.</p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image project-three">
+                <span>03</span>
+            </div>
+
+            <div class="project-info">
+                <span>MARKETING</span>
+                <h3>Social Growth</h3>
+                <p>Продвижение социальных сетей.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <span class="about-label">О НАШЕЙ КОМПАНИИ</span>
+
+        <h2>
+            Мы превращаем
+            <span>идеи в результат.</span>
+        </h2>
+
+        <p>
+            HIDZARU — маркетинговое агентство,
+            которое помогает бизнесу развиваться
+            в цифровом пространстве.
+        </p>
+
+        <p>
+            Мы объединяем креатив, современные
+            технологии и маркетинговые стратегии,
+            чтобы создавать эффективные решения
+            для наших клиентов.
+        </p>
+
+        <a href="#contacts" class="about-button">
+            Связаться с нами →
+        </a>
+
+    </div>
+
+    <div class="about-visual">
+
+        <div class="about-glow"></div>
+
+        <div class="about-card">
+            <span>H</span>
+            <h3>HIDZARU</h3>
+            <p>THINK DIFFERENT. CREATE MORE.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="services" id="services">
+
+    <div class="section-heading">
+        <span>ЧТО МЫ ДЕЛАЕМ</span>
+        <h2>Наши услуги</h2>
+        <p>
+            Помогаем брендам становиться заметнее,
+            сильнее и успешнее.
+        </p>
+    </div>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <div class="service-number">01</div>
+            <h3>Разработка сайтов</h3>
+            <p>
+                Создаём современные сайты,
+                которые помогают бизнесу развиваться.
+            </p>
+            <a href="#contacts">Подробнее →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-number">02</div>
+            <h3>SMM-продвижение</h3>
+            <p>
+                Развиваем социальные сети,
+                привлекаем аудиторию и клиентов.
+            </p>
+            <a href="#contacts">Подробнее →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-number">03</div>
+            <h3>Дизайн и брендинг</h3>
+            <p>
+                Создаём визуальный стиль,
+                который выделяет компанию.
+            </p>
+            <a href="#contacts">Подробнее →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
