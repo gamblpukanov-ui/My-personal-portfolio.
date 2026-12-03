@@ -47,22 +47,48 @@ body {
 
 /* НАВИГАЦИЯ */
 
+
 .navigation {
     display: flex;
-    gap: 35px;
+    align-items: center;
+    gap: 12px;
 }
 
 .navigation a {
-    color: #a5a5b3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 19px;
+
+    color: #aaa5b8;
+    background: #12111b;
+
+    border: 1px solid #282435;
+    border-radius: 10px;
+
     text-decoration: none;
     font-size: 14px;
+    font-weight: 600;
 
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .navigation a:hover {
-    color: #a66aff;
+    color: white;
+    background: linear-gradient(135deg, #342052, #211632);
+
+    border-color: #8848e8;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 22px #8848e844;
 }
+
+.navigation a:active {
+    transform: scale(0.96);
+}
+
 
 
 /* КНОПКА В ШАПКЕ */
@@ -707,23 +733,51 @@ body {
     resize: vertical;
 }
 
+
 .modal-submit {
+    position: relative;
     width: 100%;
-    padding: 17px;
-    border: none;
-    border-radius: 12px;
-    background: linear-gradient(100deg, #7657ff, #a06cff);
-    color: white;
-    font-size: 15px;
-    font-weight: bold;
+    padding: 19px 24px;
+
+    border: 1px solid rgba(180, 150, 255, 0.4);
+    border-radius: 14px;
+
+    background: linear-gradient(
+        110deg,
+        #7040d8,
+        #925cff,
+        #7040d8
+    );
+
+    background-size: 200% 100%;
+
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
     cursor: pointer;
-    transition: 0.3s;
+
+    box-shadow:
+        0 5px 20px rgba(118, 87, 255, 0.2),
+        inset 0 1px 0 rgba(255,255,255,0.2);
+
+    transition: all 0.35s ease;
 }
 
 .modal-submit:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(118,87,255,0.3);
+    background-position: 100% 0;
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 35px rgba(118, 87, 255, 0.45),
+        0 0 20px rgba(160, 108, 255, 0.2);
 }
+
+.modal-submit:active {
+    transform: scale(0.97);
+}
+
 
 .modal-submit span {
     margin-left: 8px;
@@ -768,4 +822,51 @@ body {
     .modal-window h2 {
         font-size: 27px;
     }
+}
+
+/* ===== HIDZARU BUTTON EFFECTS ===== */
+
+.header-button,
+.main-button,
+.about-button,
+.contact-form button,
+.modal-submit,
+.modal-close {
+    transition: all 0.3s ease;
+}
+
+/* Эффект при наведении */
+
+.header-button:hover,
+.main-button:hover,
+.about-button:hover,
+.contact-form button:hover,
+.modal-submit:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(136, 72, 232, 0.4);
+    filter: brightness(1.15);
+}
+
+/* Эффект нажатия */
+
+.header-button:active,
+.main-button:active,
+.about-button:active,
+.contact-form button:active,
+.modal-submit:active,
+.modal-close:active {
+    transform: scale(0.96);
+}
+
+/* Свечение кнопки отправки */
+
+.modal-submit:hover {
+    box-shadow: 0 0 35px rgba(148, 124, 255, 0.5);
+}
+
+/* Плавное вращение крестика */
+
+.modal-close:hover {
+    transform: rotate(90deg);
+    box-shadow: 0 0 20px rgba(118, 87, 255, 0.4);
 }

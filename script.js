@@ -1,15 +1,4 @@
-const company = "HIDZARU маркетинг";
-alert(company);
-const clients = 15;
 
-if (clients > 10) {
-    alert("HIDZARU активно развивается!");
-} else {
-    alert("HIDZARU только начинает!");
-}
-function showMessage() {
-    alert("Добро пожаловать в HIDZARU!");
-}
 function changeColor() {
     document.getElementById("title").style.color = "purple";
 }
