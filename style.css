@@ -20,7 +20,7 @@ body {
 
 /* ШАПКА САЙТА */
 
-.header {
+header {
     width: 100%;
     height: 85px;
 
@@ -869,4 +869,564 @@ body {
 .modal-close:hover {
     transform: rotate(90deg);
     box-shadow: 0 0 20px rgba(118, 87, 255, 0.4);
+}
+/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
+
+/* ===== HIDZARU — MOBILE VERSION ===== */
+
+@media (max-width: 600px) {
+
+    /* Шапка */
+    .header {
+        height: auto;
+        padding: 22px 6%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    /* Меню */
+    .navigation {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+
+    .navigation a {
+        padding: 13px 5px;
+        font-size: 13px;
+        border-radius: 9px;
+    }
+
+    .header-button {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Главный экран */
+    .hero {
+        min-height: 75vh;
+        padding: 70px 7%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        line-height: 1.12;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .main-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-decoration {
+        width: 250px;
+        height: 250px;
+        right: -120px;
+        top: 180px;
+    }
+
+    /* Услуги и портфолио */
+    .services,
+    .portfolio {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .services-container,
+    .portfolio-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 27px;
+    }
+
+    .project-image {
+        height: 190px;
+    }
+
+    /* О нас */
+    .about {
+        padding: 75px 6%;
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .about-visual {
+        width: 100%;
+        height: 280px;
+    }
+
+    .about-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Контакты */
+    .contacts {
+        padding: 75px 6%;
+    }
+
+    .contact-container {
+        width: 100%;
+    }
+
+    /* Подвал */
+    .footer {
+        padding: 30px 6%;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Модальное окно */
+    .modal-window {
+        padding: 35px 22px;
+        border-radius: 18px;
+    }
+
+    .modal-window h2 {
+        font-size: 27px;
+    }
+}
+
+/* ===== MOBILE BOTTOM NAVIGATION ===== */
+
+.mobile-navigation {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    .mobile-navigation {
+        position: fixed;
+        bottom: 15px;
+        left: 12px;
+        right: 12px;
+        z-index: 999;
+
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        padding: 12px 5px;
+
+        background: rgba(18, 16, 29, 0.94);
+        border: 1px solid rgba(166, 106, 255, 0.25);
+        border-radius: 25px;
+
+        backdrop-filter: blur(20px);
+        box-shadow: 0 8px 35px rgba(0, 0, 0, 0.5);
+    }
+
+    .mobile-nav-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        width: 58px;
+        min-height: 58px;
+
+        color: #858091;
+        text-decoration: none;
+
+        font-size: 10px;
+        transition: 0.3s;
+    }
+
+    .mobile-nav-item svg {
+        width: 23px;
+        height: 23px;
+
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+
+        transition: 0.3s;
+    }
+
+    .mobile-nav-item.active {
+        color: #b98aff;
+    }
+
+    .mobile-nav-item.active svg {
+        filter: drop-shadow(0 0 7px #a66aff);
+    }
+
+    .mobile-nav-item:active {
+        transform: scale(0.9);
+    }
+
+    body {
+        padding-bottom: 105px;
+    }
+}
+@media (max-width: 600px) {
+
+    .header .navigation,
+    .header .header-button {
+        display: none;
+    }
+
+    .header {
+        justify-content: center;
+    }
+
+}
+
+/* ===== КОМПАКТНАЯ МОБИЛЬНАЯ ВЕРСИЯ ===== */
+
+@media (max-width: 600px) {
+
+    /* Заголовки */
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    /* Обычный текст */
+    p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* Поля ввода */
+    input,
+    textarea {
+        font-size: 13px;
+        padding: 11px 13px;
+        border-radius: 10px;
+    }
+
+    textarea {
+        min-height: 100px;
+    }
+
+    /* Кнопки */
+    button,
+    .header-button,
+    .about-button {
+        font-size: 13px;
+        padding: 11px 16px;
+    }
+
+    /* Отступы между блоками */
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .contact-container,
+    .contact-form {
+        gap: 12px;
+    }
+
+}
+@media (max-width: 600px) {
+    .header .logo {
+        display: none;
+    }
+}
+
+/* ===== HIDZARU — MOBILE DESIGN UPDATE ===== */
+
+@media (max-width: 600px) {
+
+    /* Убираем верхнюю шапку */
+    .header {
+        display: none;
+    }
+
+    /* Общие отступы */
+    .hero,
+    .services,
+    .portfolio,
+    .about,
+    .contacts {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* Главный баннер */
+    .hero {
+        min-height: 75vh;
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.15;
+        margin-bottom: 18px;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .subtitle {
+        margin-bottom: 18px;
+    }
+
+    .main-button {
+        width: auto;
+        display: inline-block;
+        padding: 14px 22px;
+        border-radius: 12px;
+    }
+
+    /* Заголовки разделов */
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* Карточки услуг */
+    .service-card {
+        padding: 24px 21px;
+        border-radius: 17px;
+        background: linear-gradient(145deg, #171421, #100f18);
+        border: 1px solid rgba(166, 106, 255, 0.2);
+    }
+
+    .service-number {
+        margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+        font-size: 19px;
+    }
+
+    .service-card p {
+        font-size: 13px;
+    }
+
+    /* Карточки портфолио */
+    .project-card {
+        border-radius: 17px;
+        border: 1px solid rgba(166, 106, 255, 0.2);
+    }
+
+    .project-image {
+        height: 170px;
+    }
+
+    .project-image span {
+        font-size: 48px;
+    }
+
+    .project-info {
+        padding: 21px;
+    }
+
+    .project-info h3 {
+        font-size: 18px;
+    }
+
+    .project-info p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* Блок О нас */
+    .about {
+        gap: 25px;
+    }
+
+    .about-content h2 {
+        font-size: 31px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .about-visual {
+        height: 240px;
+    }
+
+    .about-card {
+        height: 205px;
+        border-radius: 18px;
+    }
+
+    .about-card span {
+        font-size: 60px;
+    }
+
+    /* Контактная форма */
+    .contact-form {
+        gap: 13px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 14px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    .contact-form textarea {
+        min-height: 115px;
+    }
+
+    .contact-form button {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    /* Модальное окно */
+    .modal-window {
+        padding: 30px 20px;
+        border-radius: 20px;
+    }
+
+    .modal-window h2 {
+        font-size: 25px;
+    }
+
+    .modal-window input,
+    .modal-window textarea {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    .modal-submit {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    /* Нижнее меню */
+    .mobile-navigation {
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        padding: 9px 3px;
+        border-radius: 20px;
+    }
+
+}
+@media (max-width: 600px) {
+    .about-card {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        overflow: hidden;
+        border-radius: 22px;
+        background-size: cover;
+        background-position: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .about-visual {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+@media (max-width: 600px) {
+    .about-visual {
+        display: none;
+    }
+}
+@media (max-width: 600px) {
+    body {
+        background: #0c0b13;
+    }
+}
+@media (max-width: 600px) {
+    body {
+        padding-bottom: 0;
+    }
+}
+
+/* МОБИЛЬНАЯ АНИМАЦИЯ ВКЛАДОК */
+
+/* Плавность значков и текста */
+.mobile-nav-item svg,
+.mobile-nav-item span {
+    transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 1.2s ease;
+}
+
+/* Выбранная вкладка */
+.mobile-nav-item.active svg {
+    transform: scale(1.25);
+    filter: drop-shadow(0 0 6px #8175ff)
+            drop-shadow(0 0 10px #8175ff);
+}
+
+/* Увеличение значка при нажатии */
+.mobile-nav-item:active svg {
+    transform: scale(1.25);
+}
+
+/* Если вкладка уже выбрана, увеличение при касании усиливается */
+.mobile-nav-item.active:active svg {
+    transform: scale(1.35);
+}
+
+/* Подсветка активной подписи */
+.mobile-nav-item.active span {
+    color: #a69cff;
+}
+
+/* Убираем стандартную подсветку на телефонах */
+.mobile-nav-item {
+    -webkit-tap-highlight-color: transparent;
 }

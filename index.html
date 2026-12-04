@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="ru">
 
@@ -7,33 +8,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>HIDZARU — Digital Agency</title>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- ШАПКА -->
     <header class="header">
 
         <div class="logo">HIDZARU<span>.</span></div>
 
         <nav class="navigation">
-            <a href="#home">Главная</a>
-            <a href="#services">Услуги</a>
-            <a href="#about">О нас</a>
-            <a href="#contacts">Контакты</a>
+            <a href="index.html">Главная</a>
+            <a href="services.html">Услуги</a>
+            <a href="about.html">О нас</a>
+            <a href="portfolio.html">Портфолио</a>
+            <a href="contacts.html">Контакты</a>
         </nav>
 
-        <a href="#contacts" class="header-button">
+        <a href="#" class="header-button" id="openModal">
             Обсудить проект
         </a>
 
     </header>
 
-
+    <!-- ГЛАВНАЯ -->
     <main>
 
-        <section class="hero" id="home">
+        <section class="hero">
 
             <div class="hero-content">
 
@@ -52,7 +57,7 @@
                     среди конкурентов.
                 </p>
 
-                <a href="#contacts" class="main-button">
+                <a href="#" class="main-button" id="openModalMain">
                     Начать сотрудничество
                 </a>
 
@@ -64,253 +69,55 @@
 
     </main>
 
-
-<!-- BEAUTIFUL CONTACT MODAL -->
-<div class="modal-overlay" id="contacts">
-
-    <div class="modal-window">
-
-        <button class="modal-close" id="closeModal" aria-label="Закрыть">
-            ×
-        </button>
-
-        <div class="modal-label">HIDZARU DIGITAL AGENCY</div>
-
-        <h2>Давайте создадим<br><span>что-то великое.</span></h2>
-
-        <p class="modal-description">
-            Расскажите нам о своей идее.
-            Мы свяжемся с вами для обсуждения проекта.
-        </p>
-
-        <form id="contactForm">
-
-            <input type="text" id="name"
-                placeholder="Ваше имя" required>
-
-            <input type="email" id="email"
-                placeholder="Ваш Email" required>
-
-            <textarea id="message"
-                placeholder="Расскажите о вашем проекте"
-                required></textarea>
-
-            <button type="submit" class="modal-submit">
-                Отправить заявку <span>→</span>
-            </button>
-
-        </form>
-
-        <div class="success-message" id="successMessage">
-            Спасибо! Ваша заявка подготовлена.
-        </div>
-
-        <div class="modal-footer">
-            © 2026 HIDZARU
-        </div>
-
-    </div>
-
-</div>
-
-
-    <div class="section-heading">
-        <span>ДАВАЙТЕ РАБОТАТЬ ВМЕСТЕ</span>
-        <h2>Есть идея? Обсудим!</h2>
-        <p>
-            Расскажите о своём проекте,
-            и мы поможем воплотить его в жизнь.
-        </p>
-    </div>
-
-    <div class="contact-container">
-
-        <form id="contactForm" onsubmit="event.preventDefault(); checkForm();">
-
-            <input
-                type="text"
-                id="name"
-                placeholder="Ваше имя"
-                required
-            >
-
-            <input
-                type="email"
-                placeholder="Ваш Email"
-                required
-            >
-
-            <textarea
-                placeholder="Расскажите о вашем проекте"
-                required
-            ></textarea>
-
-            <button type="submit">
-                Отправить заявку
-            </button>
-
-        </form>
-
-    </div>
-
-</section>
-
-<footer class="footer">
-    <div class="logo">HIDZARU<span>.</span></div>
-
-    <p>© 2026 HIDZARU. Все права защищены.</p>
-</footer>
-
-
-<section class="portfolio" id="portfolio">
-
-    <div class="section-heading">
-        <span>НАШИ РАБОТЫ</span>
-        <h2>Избранные проекты</h2>
-        <p>
-            Решения, которые помогают брендам
-            становиться заметнее.
-        </p>
-    </div>
-
-    <div class="portfolio-container">
-
-        <div class="project-card">
-            <div class="project-image project-one">
-                <span>01</span>
-            </div>
-
-            <div class="project-info">
-                <span>WEB DESIGN</span>
-                <h3>Digital Experience</h3>
-                <p>Разработка современного сайта.</p>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-image project-two">
-                <span>02</span>
-            </div>
-
-            <div class="project-info">
-                <span>BRANDING</span>
-                <h3>Creative Identity</h3>
-                <p>Создание фирменного стиля.</p>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-image project-three">
-                <span>03</span>
-            </div>
-
-            <div class="project-info">
-                <span>MARKETING</span>
-                <h3>Social Growth</h3>
-                <p>Продвижение социальных сетей.</p>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="about" id="about">
-
-    <div class="about-content">
-
-        <span class="about-label">О НАШЕЙ КОМПАНИИ</span>
-
-        <h2>
-            Мы превращаем
-            <span>идеи в результат.</span>
-        </h2>
-
-        <p>
-            HIDZARU — маркетинговое агентство,
-            которое помогает бизнесу развиваться
-            в цифровом пространстве.
-        </p>
-
-        <p>
-            Мы объединяем креатив, современные
-            технологии и маркетинговые стратегии,
-            чтобы создавать эффективные решения
-            для наших клиентов.
-        </p>
-
-        <a href="#contacts" class="about-button">
-            Связаться с нами →
-        </a>
-
-    </div>
-
-    <div class="about-visual">
-
-        <div class="about-glow"></div>
-
-        <div class="about-card">
-            <span>H</span>
-            <h3>HIDZARU</h3>
-            <p>THINK DIFFERENT. CREATE MORE.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="services" id="services">
-
-    <div class="section-heading">
-        <span>ЧТО МЫ ДЕЛАЕМ</span>
-        <h2>Наши услуги</h2>
-        <p>
-            Помогаем брендам становиться заметнее,
-            сильнее и успешнее.
-        </p>
-    </div>
-
-    <div class="services-container">
-
-        <div class="service-card">
-            <div class="service-number">01</div>
-            <h3>Разработка сайтов</h3>
-            <p>
-                Создаём современные сайты,
-                которые помогают бизнесу развиваться.
-            </p>
-            <a href="#contacts">Подробнее →</a>
-        </div>
-
-        <div class="service-card">
-            <div class="service-number">02</div>
-            <h3>SMM-продвижение</h3>
-            <p>
-                Развиваем социальные сети,
-                привлекаем аудиторию и клиентов.
-            </p>
-            <a href="#contacts">Подробнее →</a>
-        </div>
-
-        <div class="service-card">
-            <div class="service-number">03</div>
-            <h3>Дизайн и брендинг</h3>
-            <p>
-                Создаём визуальный стиль,
-                который выделяет компанию.
-            </p>
-            <a href="#contacts">Подробнее →</a>
-        </div>
-
-    </div>
-
-</section>
-
-
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+    <!-- МОДАЛЬНОЕ ОКНО -->
+   
+<!-- МОБИЛЬНОЕ НИЖНЕЕ МЕНЮ -->
+<nav class="mobile-navigation">
+
+    <a href="index.html" class="mobile-nav-item active">
+        <svg viewBox="0 0 24 24">
+            <path d="M3 10.5L12 3l9 7.5"/>
+            <path d="M5.5 9.5V21h13V9.5"/>
+            <path d="M9.5 21v-7h5v7"/>
+        </svg>
+        <span>Главная</span>
+    </a>
+
+    <a href="services.html" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24">
+            <rect x="3" y="7" width="18" height="14" rx="2"/>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            <path d="M3 12h18"/>
+        </svg>
+        <span>Услуги</span>
+    </a>
+
+    <a href="about.html" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="10" cy="7" r="4"/>
+            <path d="M20 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <span>О нас</span>
+    </a>
+
+    <a href="portfolio.html" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="8" height="8" rx="2"/>
+            <rect x="13" y="3" width="8" height="8" rx="2"/>
+            <rect x="3" y="13" width="8" height="8" rx="2"/>
+            <rect x="13" y="13" width="8" height="8" rx="2"/>
+        </svg>
+        <span>Работы</span>
+    </a>
+
+    <a href="contacts.html" class="mobile-nav-item">
+        <svg viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="3"/>
+            <path d="m3 7 9 7 9-7"/>
+        </svg>
+        <span>Контакты</span>
+    </a>
+
+</nav>

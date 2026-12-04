@@ -49,12 +49,15 @@ function hideModal() {
     document.body.style.overflow = "";
 }
 
-// Открытие окна по всем ссылкам на контакты
-document.querySelectorAll('a[href="#contacts"]').forEach(link => {
-    link.addEventListener("click", function(event) {
-        event.preventDefault();
-        openModal();
-    });
+// Открытие модального окна
+document.getElementById("openModal").addEventListener("click", function(event) {
+    event.preventDefault();
+    openModal();
+});
+
+document.getElementById("openModalMain").addEventListener("click", function(event) {
+    event.preventDefault();
+    openModal();
 });
 
 // Закрытие
